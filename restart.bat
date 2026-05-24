@@ -1,0 +1,6 @@
+@echo off
+echo Stopping any running instances...
+taskkill /F /IM java.exe 2>nul
+timeout /t 1 /nobreak >nul
+echo Starting Snakes and Ladders Game...
+java SnakesAndLaddersGame
